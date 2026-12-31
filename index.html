@@ -261,7 +261,7 @@
   .price{font-family:"Marcellus",serif;font-size:2.2rem;line-height:1;margin:0 0 .4rem}
   .price small{font-family:"Manrope",sans-serif;font-size:.9rem;color:var(--ink-3);font-weight:700}
   .product-card.dark .price small{color:var(--on-navy-2)}
-  @media(max-width:560px){ .hero-ctas .btn,.cta-products .btn{width:100%} }
+  @media(max-width:700px){ .hero-ctas .btn,.cta-products .btn,.product-card .btn,.cta .btn{width:100%} }
 
 </style>
 </head>
@@ -289,7 +289,7 @@
     <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
     <nav class="nav-links" id="navLinks" aria-label="Main">
       <a href="#principle">The Principle</a>
-      <a href="#products">Products</a>
+      <a href="#pricing">Products</a>
       <a href="#reader">Trident File</a>
       <a href="#who">Who It Serves</a>
       <a href="#standards">Standards</a>
@@ -314,8 +314,8 @@
           <a class="btn btn-ghost" href="#pricing">See pricing</a>
         </div>
         <div class="hero-proof" aria-label="How a private trial works">
-          <div><strong>One file</strong><span>An old, closed file is enough</span></div>
-          <div><strong>Your login</strong><span>Private, opened for you alone</span></div>
+          <div><strong>Then one file</strong><span>Your old, closed file, only if you choose</span></div>
+          <div><strong>Sample first</strong><span>Invented data, no sign-in, nothing of yours needed</span></div>
           <div><strong>Deleted after</strong><span>The file is removed once read</span></div>
         </div>
       </div>
@@ -424,7 +424,7 @@
   </section>
 
   <!-- PRODUCTS -->
-  <section id="products" style="padding-top:1rem"><span id="pricing"></span>
+  <section id="pricing" style="padding-top:1rem">
     <div class="wrap">
       <div class="section-head">
         <span class="no">PRODUCTS</span>
@@ -437,7 +437,7 @@
           <h3>Trident File</h3>
           <p>Trident File is built for experienced adjusters and examiners who carry a claim themselves. It reads the file as you already keep it and assembles the evidence and reasoning, so your judgement stands clearly behind the call.</p>
           <ul>
-            <li><div class="price">$49 <small>per user / month</small></div>Monthly. No annual lock-in. First pilot month free after sample.</li>
+            <li><div class="price">$49 <small>per user / month</small></div>Single user allowed. Monthly, no annual lock-in. First pilot month free, billing starts month two.</li>
             <li><strong>Made for</strong> &nbsp;Adjusters and examiners carrying complex claims</li>
             <li><strong>Works from</strong> &nbsp;The file as it is, no new system first</li>
             <li><strong>The record</strong> &nbsp;Evidence and reasoning, in one place</li>
@@ -452,7 +452,7 @@
           <h3>Trident Standard</h3>
           <p>Trident Standard is built for claims leaders responsible for decision quality across a team. It brings one evidence and reasoning standard to human and agent-made decisions, so every call can be reviewed, coached, and trusted.</p>
           <ul>
-            <li><div class="price">$79 <small>per user / month, minimum 5 users</small></div>Monthly. No annual lock-in. First pilot month free after sample.</li>
+            <li><div class="price">$79 <small>per user / month</small></div>Minimum 5 users. Monthly, no annual lock-in, no card for sample. First pilot month free, billing starts month two.</li>
             <li><strong>Made for</strong> &nbsp;Claims leaders, directors, and operations leaders</li>
             <li><strong>Works with</strong> &nbsp;Human and agent-made decisions</li>
             <li><strong>The record</strong> &nbsp;The reasoning behind the decision, kept</li>
@@ -598,7 +598,7 @@
       </a>
       <nav class="foot-links" aria-label="Footer">
         <a href="#principle">The Principle</a>
-        <a href="#products">Products</a>
+        <a href="#pricing">Products</a>
         <a href="#reader">Trident File</a>
         <a href="https://reader.syntropyintel.com/" target="_blank" rel="noopener">Open Trident File</a>
         <a href="https://labs.syntropyintel.com/demo" target="_blank" rel="noopener">Trident Standard</a>

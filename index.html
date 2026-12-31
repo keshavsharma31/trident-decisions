@@ -82,7 +82,7 @@
   .menu-btn{display:none;background:none;border:1px solid var(--line-2);border-radius:4px;width:48px;height:48px;cursor:pointer;color:var(--ink);font-size:1.25rem;line-height:1}
   @media(max-width:980px){
     .menu-btn{display:grid;place-items:center}
-    .nav-links{display:none;position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;padding:.75rem 1.25rem 1.25rem}
+    .nav-links{z-index:60;display:none;position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;padding:.75rem 1.25rem 1.25rem}
     .nav-links.open{display:flex}
     .nav-links a{padding:.85rem .5rem}
     .nav-links .btn{margin-top:.5rem}
@@ -314,9 +314,9 @@
           <a class="btn btn-ghost" href="#pricing">See pricing</a>
         </div>
         <div class="hero-proof" aria-label="How a private trial works">
-          <div><strong>Then one file</strong><span>Your old, closed file, only if you choose</span></div>
           <div><strong>Sample first</strong><span>Invented data, no sign-in, nothing of yours needed</span></div>
-          <div><strong>Deleted after</strong><span>The file is removed once read</span></div>
+          <div><strong>Then one file</strong><span>Your old, closed file, only if you choose</span></div>
+          <div><strong>Deleted after</strong><span>The file is deleted after reading, record kept only for you</span></div>
         </div>
       </div>
       <figure class="hero-media" style="margin:0">
@@ -578,7 +578,7 @@
       <img src="/mark.png" alt="" width="60" height="60" style="display:block;border-radius:6px" />
       <h2>See it on a file you already know.</h2>
       <p>Request a private login and try Trident yourself on one old closed file. No live data, no commitment, and the file is deleted after it is read.</p>
-      <a class="btn btn-gold" href="mailto:keshavsharmaattyndall@gmail.com?subject=Trident%20private%20access%20request">Request Private Access</a>
+      <a class="btn btn-gold" href="mailto:shambhav@syntropyintel.com?subject=Trident%20private%20access%20request">Request Private Access</a>
       <div class="cta-products">
         <a class="btn btn-outline-light" href="https://reader.syntropyintel.com/" target="_blank" rel="noopener">Open Trident File &rarr;</a>
         <a class="btn btn-outline-light" href="https://labs.syntropyintel.com/demo" target="_blank" rel="noopener">Open Trident Standard &rarr;</a>
@@ -598,7 +598,6 @@
       </a>
       <nav class="foot-links" aria-label="Footer">
         <a href="#principle">The Principle</a>
-        <a href="#pricing">Products</a>
         <a href="#reader">Trident File</a>
         <a href="https://labs.syntropyintel.com/demo" target="_blank" rel="noopener">Try Standard sample</a>
         <a href="#who">Who It Serves</a>

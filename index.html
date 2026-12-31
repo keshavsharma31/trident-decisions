@@ -17,8 +17,8 @@
     --bg-2:#FFFDF7;
     --bg-3:#EFE3D2;
     --ink:#221417;
-    --ink-2:#57444A;
-    --ink-3:#8A7378;
+    --ink-2:#463238;
+    --ink-3:#6E565E;
     --line:#E0D2BC;
     --line-2:#C9B096;
     --navy:#3D0E18;
@@ -186,7 +186,7 @@
   .product-card .p-note{margin-top:.9rem;font-size:.82rem;color:var(--ink-3)}
   .product-card.dark .p-note{color:var(--on-navy-2)}
   .reader-live{margin-top:2rem}
-  .btn-outline-light{background:transparent;color:var(--on-navy)!important;border-color:#3A4F7A}
+  .btn-outline-light{background:transparent;color:var(--on-navy)!important;border-color:#8A6A4A}
   .btn-outline-light:hover{border-color:var(--gold-2);color:#fff!important}
   .cta-products{display:flex;flex-wrap:wrap;gap:.85rem;justify-content:center;margin-top:1rem}
 
@@ -254,6 +254,15 @@
   .btn{transition:transform .35s cubic-bezier(.22,.61,.36,1),box-shadow .35s,background .35s}
   .btn:hover{transform:translateY(-1px);box-shadow:0 10px 24px rgba(61,14,24,.18)}
   .nav-links a{transition:color .3s,background .3s}
+  .test-band{background:var(--navy);color:var(--on-navy);padding:4rem 0}
+  .test-band h2{font-family:"Marcellus",serif;font-weight:400;font-size:clamp(2rem,4vw,3.2rem);line-height:1.15;margin:0 0 1rem;color:#fff;max-width:48rem}
+  .test-band p{color:var(--on-navy-2);font-size:1.12rem;max-width:42rem;margin:0 0 1rem}
+  .test-band .q{font-family:"Marcellus",serif;font-size:1.5rem;color:var(--gold-2)}
+  .price{font-family:"Marcellus",serif;font-size:2.2rem;line-height:1;margin:0 0 .4rem}
+  .price small{font-family:"Manrope",sans-serif;font-size:.9rem;color:var(--ink-3);font-weight:700}
+  .product-card.dark .price small{color:var(--on-navy-2)}
+  @media(max-width:560px){ .hero-ctas .btn,.cta-products .btn{width:100%} }
+
 </style>
 </head>
 <body>
@@ -284,6 +293,7 @@
       <a href="#reader">Trident File</a>
       <a href="#who">Who It Serves</a>
       <a href="#standards">Standards</a>
+      <a href="#pricing">Pricing</a>
       <a href="#company">Company</a>
       <a class="btn btn-gold" href="#access">Request Private Access</a>
     </nav>
@@ -300,8 +310,8 @@
         <h1 class="display">Decisions that<br />show their <em>work.</em></h1>
         <p class="lead">Trident reads the claim file, assembles the evidence, and presents the reasoning behind a recommendation in one place. The tool does the reading. Your adjuster does the deciding.</p>
         <div class="hero-ctas">
-          <a class="btn btn-navy" href="#access">Try it on one closed file</a>
-          <a class="btn btn-ghost" href="#products">Explore Products</a>
+          <a class="btn btn-navy" href="https://labs.syntropyintel.com/demo" target="_blank" rel="noopener">Try the sample, no sign-in</a>
+          <a class="btn btn-ghost" href="#pricing">See pricing</a>
         </div>
         <div class="hero-proof" aria-label="How a private trial works">
           <div><strong>One file</strong><span>An old, closed file is enough</span></div>
@@ -323,6 +333,14 @@
   </div>
 
   <!-- PRINCIPLE -->
+  <section class="test-band" aria-label="Do you need Trident">
+    <div class="wrap">
+      <h2>You probably don&rsquo;t need Trident.</h2>
+      <p>Not if a file questioned months later can already show its evidence, its reasoning, and why that call was made. Not if every decision across the team holds that same standard, without a leader reading every file.</p>
+      <p class="q">Can yours, every time?</p>
+    </div>
+  </section>
+
   <section id="principle">
     <div class="wrap">
       <div class="section-head">
@@ -406,7 +424,7 @@
   </section>
 
   <!-- PRODUCTS -->
-  <section id="products" style="padding-top:1rem">
+  <section id="products" style="padding-top:1rem"><span id="pricing"></span>
     <div class="wrap">
       <div class="section-head">
         <span class="no">PRODUCTS</span>
@@ -419,6 +437,7 @@
           <h3>Trident File</h3>
           <p>Trident File is built for experienced adjusters and examiners who carry a claim themselves. It reads the file as you already keep it and assembles the evidence and reasoning, so your judgement stands clearly behind the call.</p>
           <ul>
+            <li><div class="price">$49 <small>per user / month</small></div>Monthly. No annual lock-in. First pilot month free after sample.</li>
             <li><strong>Made for</strong> &nbsp;Adjusters and examiners carrying complex claims</li>
             <li><strong>Works from</strong> &nbsp;The file as it is, no new system first</li>
             <li><strong>The record</strong> &nbsp;Evidence and reasoning, in one place</li>
@@ -433,6 +452,7 @@
           <h3>Trident Standard</h3>
           <p>Trident Standard is built for claims leaders responsible for decision quality across a team. It brings one evidence and reasoning standard to human and agent-made decisions, so every call can be reviewed, coached, and trusted.</p>
           <ul>
+            <li><div class="price">$79 <small>per user / month, minimum 5 users</small></div>Monthly. No annual lock-in. First pilot month free after sample.</li>
             <li><strong>Made for</strong> &nbsp;Claims leaders, directors, and operations leaders</li>
             <li><strong>Works with</strong> &nbsp;Human and agent-made decisions</li>
             <li><strong>The record</strong> &nbsp;The reasoning behind the decision, kept</li>
@@ -584,7 +604,8 @@
         <a href="https://labs.syntropyintel.com/demo" target="_blank" rel="noopener">Trident Standard</a>
         <a href="#who">Who It Serves</a>
         <a href="#standards">Standards</a>
-        <a href="#company">Company</a>
+        <a href="#pricing">Pricing</a>
+      <a href="#company">Company</a>
         <a href="/privacy">Privacy Policy</a>
       </nav>
     </div>

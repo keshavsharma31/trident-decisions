@@ -1,0 +1,4 @@
+Contact: mailto:shambhav@syntropyintel.com
+Expires: 2028-01-02T00:00:00Z
+Preferred-Languages: en
+Canonical: https://trident.syntropyintel.com/.well-known/security.txt
